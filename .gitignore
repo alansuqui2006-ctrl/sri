@@ -1,0 +1,6 @@
+*.csv
+*.json
+*.txt
+*.html
+__pycache__/
+.env
